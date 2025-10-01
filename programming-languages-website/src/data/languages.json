@@ -1,0 +1,42 @@
+[
+    {
+        "name": "JavaScript",
+        "description": "A high-level, dynamic, untyped, and interpreted programming language, commonly used for web development.",
+        "resources": {
+            "documentation": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+            "examples": "https://www.w3schools.com/js/"
+        }
+    },
+    {
+        "name": "Python",
+        "description": "A high-level, interpreted programming language known for its readability and versatility.",
+        "resources": {
+            "documentation": "https://docs.python.org/3/",
+            "examples": "https://www.w3schools.com/python/"
+        }
+    },
+    {
+        "name": "Java",
+        "description": "A high-level, class-based, object-oriented programming language designed to have as few implementation dependencies as possible.",
+        "resources": {
+            "documentation": "https://docs.oracle.com/en/java/",
+            "examples": "https://www.w3schools.com/java/"
+        }
+    },
+    {
+        "name": "C++",
+        "description": "A general-purpose programming language created as an extension of the C programming language, known for its performance and efficiency.",
+        "resources": {
+            "documentation": "https://en.cppreference.com/w/",
+            "examples": "https://www.w3schools.com/cpp/"
+        }
+    },
+    {
+        "name": "Ruby",
+        "description": "A dynamic, open-source programming language with a focus on simplicity and productivity.",
+        "resources": {
+            "documentation": "https://www.ruby-lang.org/en/documentation/",
+            "examples": "https://www.w3schools.com/ruby/"
+        }
+    }
+]
